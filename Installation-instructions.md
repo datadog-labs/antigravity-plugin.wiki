@@ -96,7 +96,7 @@ To change the site, see [Changing your site or organization later](#changing-you
 
 ## The plugin stopped working after an update
 
-Updating the plugin resets its configuration, including your Datadog site. Run `/ddsetup` again, then [restart the MCP server](#step-3---restart-the-datadog-mcp-server) and [sign in again](#step-4---sign-in-to-datadog).
+Updating the plugin resets its configuration, including your Datadog site. Run `/ddsetup` again, as described in [Step 2](#step-2---run-ddsetup).
 
 ## Conflicts with another Datadog MCP server
 
