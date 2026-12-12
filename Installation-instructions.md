@@ -108,5 +108,5 @@ If you already registered a Datadog MCP server yourself, for example a `datadog`
 
 Run `/ddconfig` in the chat. It can change the Datadog site, switch to a different organization, or troubleshoot a server that was previously working but has stopped responding.
 
-- **After changing the site**, [restart the MCP server](#step-3---restart-the-datadog-mcp-server) and [sign in again](#step-4---sign-in-to-datadog).
+- **After changing the site**, [sign in again](#step-3---sign-in-to-datadog).
 - **To switch to another organization on the same site**, open the plugin's **Accounts** tab, click **Sign out**, then click **Sign in** and choose the target organization in the browser.
