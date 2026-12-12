@@ -6,8 +6,7 @@ This guide explains how to install and configure the plugin, check that it works
 
 1. Install the plugin
 2. Run `/ddsetup`
-3. Restart the Datadog MCP server
-4. Sign in to Datadog
+3. Sign in to Datadog
 
 # Prerequisites
 
@@ -56,7 +55,7 @@ For more information, see [Getting Started with Datadog Sites](https://docs.data
 
 Enter your Datadog site (for example, `us1`) and wait for the agent to update your Datadog MCP connection URL.
 
-## Step 3 - Restart the Datadog MCP server
+## Step 3 - Sign in to Datadog
 
 Restart the MCP server so it uses the new site:
 
@@ -70,17 +69,11 @@ Restart the MCP server so it uses the new site:
 
 <img width="826" height="206" alt="image" src="https://github.com/user-attachments/assets/db51d140-efcd-43e8-97ca-82c71cfa8403" />
 
-## Step 4 - Sign in to Datadog
-
-On the **Accounts** tab, click **Sign in**.
-
-![After restarting, the Accounts tab shows the configured Datadog domain and a Sign in button](images/account-sign-in.png)
-
 A browser window opens. Log in to Datadog if you aren't already logged in, then approve the request to give Antigravity access to your Datadog account. Return to Antigravity when you're done.
 
 When sign-in succeeds, the account shows a **CONNECTED** badge.
 
-![The Accounts tab shows datadog-antigravity with a CONNECTED badge](images/signed-in.png)
+<img width="822" height="200" alt="The Accounts tab shows datadog-antigravity with a CONNECTED badge" src="https://github.com/user-attachments/assets/fa77f35e-ef04-4841-ad7f-442aa487e089" />
 
 # Verify the installation
 
