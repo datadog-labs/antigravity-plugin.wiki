@@ -11,7 +11,7 @@ This guide explains how to install and configure the plugin, check that it works
 
 # Prerequisites
 
-- A Datadog account
+- A Datadog account with the [required permissions](https://docs.datadoghq.com/mcp_server/setup/?tab=antigravity#required-permissions)
 - Antigravity installed
 
 # Installation
