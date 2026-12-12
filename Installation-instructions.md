@@ -60,15 +60,15 @@ Enter your Datadog site (for example, `us1`) and wait for the agent to update yo
 
 Restart the MCP server so it uses the new site:
 
-1. Open **Customizations** and select the Datadog plugin from the **Installed** tab.
-2. Open the plugin's **MCP** tab.
-3. Click the ⋮ menu next to `datadog-antigravity`, then select **Restart**.
+1. Open **Plugins** and select the Datadog plugin from the **Installed** tab.
 
-![On the plugin's MCP tab, open the menu next to datadog-antigravity and click Restart](images/restart-mcp.png)
+2. Click **Go to Accounts**.
 
-A **Sign in required** banner appears. Click **Go to Accounts**.
+<img width="842" height="528" alt="image" src="https://github.com/user-attachments/assets/6c71a359-b4c0-42e1-832a-c2ec6b07f379" />
 
-![A Sign in required banner with a Go to Accounts button](images/switch-to-accounts.png)
+3. Click **Sign in**.
+
+<img width="826" height="206" alt="image" src="https://github.com/user-attachments/assets/db51d140-efcd-43e8-97ca-82c71cfa8403" />
 
 ## Step 4 - Sign in to Datadog
 
