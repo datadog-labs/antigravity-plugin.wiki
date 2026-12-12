@@ -34,11 +34,11 @@ At first, the plugin shows an MCP error on the **Accounts** tab. This is expecte
 
 Switch to the Antigravity chat, type `/ddsetup`, and press Enter.
 
-![Typing /ddsetup in the Antigravity chat shows the ddsetup command from the Datadog plugin](images/ddsetup.png)
+<img width="785" height="173" alt="Typing /ddsetup in the Antigravity chat shows the ddsetup command from the Datadog plugin" src="https://github.com/user-attachments/assets/b71f0fc6-3415-4866-8856-ece6bd006464" />
 
 The agent asks you to select a Datadog site.
 
-![/ddsetup lists the available Datadog sites and their MCP domains, then asks which one to use](images/site-selection.png)
+<img width="774" height="461" alt="/ddsetup lists the available Datadog sites and their MCP domains, then asks which one to use" src="https://github.com/user-attachments/assets/90984e23-9d80-49ee-b8f6-195ea3f1010b" />
 
 If you're not sure which site you use, check the URL in your browser when you're logged in to Datadog:
 
