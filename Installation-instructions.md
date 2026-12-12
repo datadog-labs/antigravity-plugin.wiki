@@ -57,8 +57,6 @@ Enter your Datadog site (for example, `us1`) and wait for the agent to update yo
 
 ## Step 3 - Sign in to Datadog
 
-Restart the MCP server so it uses the new site:
-
 1. Open **Plugins** and select the Datadog plugin from the **Installed** tab.
 
 2. Click **Go to Accounts**.
@@ -88,7 +86,7 @@ The agent should call the Datadog MCP server and return results from your Datado
 
 ## The MCP server still shows an error after restarting
 
-If the **MCP** tab still shows an error containing `not-setup`, the site wasn't saved. Run `/ddsetup` again, enter your site, then restart the MCP server as described in [Step 3](#step-3---restart-the-datadog-mcp-server).
+If the **MCP** tab still shows an error containing `not-setup`, the site wasn't saved. Run `/ddsetup` again, as described in [Step 2](#step-2---run-ddsetup).
 
 ## Sign-in fails, or you see no data after signing in
 
